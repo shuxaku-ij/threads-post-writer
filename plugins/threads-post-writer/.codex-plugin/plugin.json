@@ -1,0 +1,27 @@
+{
+  "name": "threads-post-writer",
+  "version": "0.1.0",
+  "description": "一次情報からThreadsの単独投稿・連続投稿を作成する日本語ライティングプラグイン",
+  "author": {
+    "name": "SHUSAKU KUMABE",
+    "url": "https://github.com/shuxaku-ij"
+  },
+  "homepage": "https://github.com/shuxaku-ij/threads-post-writer",
+  "repository": "https://github.com/shuxaku-ij/threads-post-writer",
+  "license": "MIT",
+  "keywords": ["threads", "writing", "japanese", "social-media"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Threads投稿ライター",
+    "shortDescription": "一次情報からThreads投稿の原稿を作成します",
+    "longDescription": "テーマ、読者、目的、本人の一次情報をもとに、冒頭フック、単独投稿、連続投稿、CTAを含むThreads原稿を作成・推敲します。根拠のない実績や効果は創作しません。",
+    "developerName": "SHUSAKU KUMABE",
+    "category": "Productivity",
+    "capabilities": ["Write"],
+    "defaultPrompt": [
+      "一次情報からThreads投稿を作ってください。",
+      "この原稿をThreads向けに推敲してください。",
+      "この内容を連続投稿に分割してください。"
+    ]
+  }
+}

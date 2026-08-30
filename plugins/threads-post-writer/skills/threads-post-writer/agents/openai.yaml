@@ -1,0 +1,7 @@
+interface:
+  display_name: "Threads投稿ライター"
+  short_description: "一次情報を軸にThreads投稿と連続投稿の原稿を作成します"
+  default_prompt: "Use $threads-post-writer to draft a Threads post from my topic and first-hand information."
+
+policy:
+  allow_implicit_invocation: true

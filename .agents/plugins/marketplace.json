@@ -1,0 +1,20 @@
+{
+  "name": "threads-post-writer",
+  "interface": {
+    "displayName": "Threads Post Writer"
+  },
+  "plugins": [
+    {
+      "name": "threads-post-writer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/threads-post-writer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
